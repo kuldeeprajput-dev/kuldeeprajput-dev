@@ -1,3 +1,4 @@
+
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=F7EEEC&width=480&lines=Kuldeep+Rajput%2C+Full-Stack+Developer;Kuldeep+Rajput%2C+Next.js+%7C+TypeScript+%7C+tRPC;Kuldeep+Rajput%2C+Building+Scalable+SaaS+%26+Web+Apps"
   alt="Typing SVG"
@@ -29,11 +30,10 @@ Full-stack web apps and the APIs behind them, mostly with **Next.js, TypeScript 
 
 ▸ Built **[macOS Portfolio](https://macos.kuldeeprajput.in)** [Repo](https://github.com/kuldeeprajput-dev/macos-portfolio) · a macOS-style desktop in the browser with 25+ apps.<br/>
 ▸ Built **[Cutnora](https://cutnora.app)** [Repo](https://github.com/kuldeeprajput-dev/cutnora) · a browser video editor with multi-track timeline, local-first, zero uploads.<br/>
+▸ Built **[BGAway](https://github.com/kuldeeprajput-dev/bgaway)** · an offline desktop bulk BG remover for Windows, Linux and macOS.<br/>
 ▸ Built **[Resuvee](https://resuvee.vercel.app)** [Repo](https://github.com/kuldeeprajput-dev/resuvee) · resume builder and ATS analyzer with PDF export.<br/>
-▸ Built **[Coursenva](https://coursenva.vercel.app)** [Repo](https://github.com/kuldeeprajput-dev/ai-course-finder) · finds free online courses with AI and builds career roadmaps.<br/>
 ▸ Built **[NewTube](https://newtube-ruddy.vercel.app)** [Repo](https://github.com/kuldeeprajput-dev/newtube) · video sharing platform with Next.js, tRPC, Drizzle, Mux and Clerk.<br/>
 ▸ Currently shipping more and getting better at engineering.
-
 <br clear="right" />
 <p>
   <strong>Tech Stack</strong>
@@ -42,6 +42,9 @@ Full-stack web apps and the APIs behind them, mostly with **Next.js, TypeScript 
   <img align="absmiddle" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-161B22?style=flat&logo=javascript&logoColor=F7DF1E" />
   <img align="absmiddle" alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" />
   <img align="absmiddle" alt="C++" src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat&logo=cplusplus&logoColor=00599C" />
+  <img align="absmiddle" alt="Rust" src="https://img.shields.io/badge/Rust-161B22?style=flat&logo=rust&logoColor=FFFFFF" />
+  <img align="absmiddle" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-161B22?style=flat&logo=kotlin&logoColor=7F52FF" />
+  <img align="absmiddle" alt="Tauri" src="https://img.shields.io/badge/Tauri-161B22?style=flat&logo=tauri&logoColor=FFC131" />
   <img align="absmiddle" alt="React" src="https://img.shields.io/badge/React-161B22?style=flat&logo=react&logoColor=61DAFB" />
   <img align="absmiddle" alt="Next.js" src="https://img.shields.io/badge/Next.js-161B22?style=flat&logo=nextdotjs&logoColor=FFFFFF" />
   <img align="absmiddle" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat&logo=tailwindcss&logoColor=06B6D4" />
@@ -76,12 +79,6 @@ Full-stack web apps and the APIs behind them, mostly with **Next.js, TypeScript 
 <p>
   <strong>Find Me On</strong>
   &nbsp;
-  <a href="https://x.com/kuldeepdotcom">
-    <img align="absmiddle" alt="X" src="https://img.shields.io/badge/X-161B22?style=flat&logo=x&logoColor=FFFFFF" />
-  </a>
-  <a href="https://www.linkedin.com/in/kuldeepdotcom/">
-    <img align="absmiddle" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-161B22?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTQgOWgzLjV2MTFINHpNNS43IDMuNWEyIDIgMCAxMTAgNCAyIDIgMCAwMTAtNHpNMTAgOWgzLjR2MS41Yy41LS45IDEuNi0xLjggMy4zLTEuOCAzLjQgMCA0LjMgMi4xIDQuMyA1VjIwaC0zLjV2LTUuNWMwLTEuMy0uMy0yLjMtMS43LTIuM3MtMi4zIDEtMi4zIDIuM1YyMEgxMHoiLz48L3N2Zz4=" />
-  </a>
   <a href="https://discord.gg/83pUwkanWn">
     <img align="absmiddle" alt="Discord" src="https://img.shields.io/badge/Discord-161B22?style=flat&logo=discord&logoColor=5865F2" />
   </a>
@@ -93,8 +90,5 @@ Full-stack web apps and the APIs behind them, mostly with **Next.js, TypeScript 
   </a>
   <a href="https://t.me/kuldeepdotcom">
     <img align="absmiddle" alt="Telegram" src="https://img.shields.io/badge/Telegram-161B22?style=flat&logo=telegram&logoColor=26A5E4" />
-  </a>
-  <a href="https://dev.to/kuldeeprajput-dev">
-    <img align="absmiddle" alt="DEV Community" src="https://img.shields.io/badge/DEV_Community-161B22?style=flat&logo=devdotto&logoColor=FFFFFF" />
   </a>
 </p>
